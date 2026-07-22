@@ -1,0 +1,13 @@
+{
+  "name": "mcstorage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persistence server for the Storage Room Master Plan drag-and-drop page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
